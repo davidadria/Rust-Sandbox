@@ -48,7 +48,8 @@ Rust-Sandbox/
 │   ├── AC05-reproductor_multimedia
 │   ├── AC06-dominios
 │   ├── AC07-cuenta_bancaria
-│   └── AC08-gestor_inventario
+│   ├── AC08-gestor_inventario
+│   └── AC09-libreta_profesor
 ├── .gitignore
 └── README.md
 ```
@@ -183,6 +184,12 @@ Lo más básico de todos los lenguajes de programación.
 - Insertar
 - Recorrer
 - Modificar
+
+### [Libreta Profesor](./ejercicios/AC09-libreta_profesor)
+
+Nota: basado en PR05-1_Programacion
+
+-
 
 ## 100 Days of Rust
 
