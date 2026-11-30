@@ -187,9 +187,12 @@ Lo más básico de todos los lenguajes de programación.
 
 ### [Libreta Profesor](./ejercicios/AC09-libreta_profesor)
 
-Nota: basado en PR05-1_Programacion
-
--
+- Struct
+- Impl
+- Funciones
+- Vec
+- Ownership & Borrowing
+- Control de errores simple
 
 ## 100 Days of Rust
 
