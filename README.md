@@ -33,6 +33,7 @@ Rust-Sandbox/
 ├── 06-ownership_borrowing_slices
 ├── 07-impl_blocks
 ├── 08-common_data_structures
+├── 09-rare_data_structures
 ├── 100_days_rust
 │   ├── PR001-age_to_days
 │   ├── PR002-finding_nemo
@@ -126,6 +127,15 @@ Lo más básico de todos los lenguajes de programación.
 - Vector
 - HashMap
 - HashSet
+
+### [09 - Rare Data Structures](./09-rare_data_structures)
+
+- BTreeMap
+- BTreeSet
+- Stack
+- Queue
+- BinaryHeap
+- LinkedList
 
 ## Ejercicios
 
