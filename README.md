@@ -11,7 +11,8 @@ Guía a Seguir
 [Roadmap](https://roadmap.sh/rust)
 
 Libro Oficial  
-[The Rust Programming Language](https://doc.rust-lang.org/book/)
+[ES - El Lenguaje de Programación Rust](https://book.rustlang-es.org/)  
+[EN - The Rust Programming Language](https://doc.rust-lang.org/book/)
 
 Ejemplos Ejecutables  
 [Rust-By-Example](https://doc.rust-lang.org/rust-by-example/es/index.html)
