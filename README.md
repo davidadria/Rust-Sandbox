@@ -4,20 +4,20 @@ Aprendiendo Rust desde 0
 
 ## Recursos
 
-Toda la información del lenguaje  
+Toda la información del lenguaje
 [Web-Oficial](https://rust-lang.org/es/)
 
-Guía a Seguir  
+Guía a Seguir
 [Roadmap](https://roadmap.sh/rust)
 
-Libro Oficial  
-[ES - El Lenguaje de Programación Rust](https://book.rustlang-es.org/)  
+Libro Oficial
+[ES - El Lenguaje de Programación Rust](https://book.rustlang-es.org/)
 [EN - The Rust Programming Language](https://doc.rust-lang.org/book/)
 
-Ejemplos Ejecutables  
+Ejemplos Ejecutables
 [Rust-By-Example](https://doc.rust-lang.org/rust-by-example/es/index.html)
 
-Proyectos de Internet  
+Proyectos de Internet
 [100 Days of Rust](https://github.com/LiveGray/100-Days-Of-Rust)
 
 ## Estructura
@@ -51,7 +51,9 @@ Rust-Sandbox/
 │   ├── AC06-dominios
 │   ├── AC07-cuenta_bancaria
 │   ├── AC08-gestor_inventario
-│   └── AC09-libreta_profesor
+│   ├── AC09-libreta_profesor
+│   ├── AC09-libreta_profesor
+│   └── AC10-gestor_tareas
 ├── .gitignore
 └── README.md
 ```
@@ -204,6 +206,16 @@ Lo más básico de todos los lenguajes de programación.
 - Vec
 - Ownership & Borrowing
 - Control de errores simple
+
+### [Gestor de Tareas](./ejercicios/AC10-gestor_tareas)
+
+- Structs
+- Vec
+- VecDeque
+- HashMap
+- BTreeMap
+- BTreeSet
+- BinaryHeap
 
 ## 100 Days of Rust
 
