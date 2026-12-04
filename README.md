@@ -215,7 +215,6 @@ Lo más básico de todos los lenguajes de programación.
 - HashMap
 - BTreeMap
 - BTreeSet
-- BinaryHeap
 
 ## 100 Days of Rust
 
