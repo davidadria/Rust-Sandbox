@@ -52,7 +52,6 @@ Rust-Sandbox/
 │   ├── AC07-cuenta_bancaria
 │   ├── AC08-gestor_inventario
 │   ├── AC09-libreta_profesor
-│   ├── AC09-libreta_profesor
 │   └── AC10-gestor_tareas
 ├── .gitignore
 └── README.md
