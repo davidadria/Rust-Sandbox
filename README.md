@@ -41,6 +41,7 @@ Rust-Sandbox/
 ├── 08-common_data_structures
 ├── 09-rare_data_structures
 ├── 10-functional_language
+├── 11-generics_traits
 ├── 100_days_rust
 │   ├── PR001-age_to_days
 │   ├── PR002-finding_nemo
@@ -171,6 +172,10 @@ Lo más básico de todos los lenguajes de programación.
   - Any
   - All
   - Fold
+
+### [11 - Generics & Traits](./11-generics_traits)
+
+-
 
 ## Ejercicios
 
