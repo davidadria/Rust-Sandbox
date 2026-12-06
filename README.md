@@ -34,7 +34,7 @@ Rust-Sandbox/
 ├── 07-impl_blocks
 ├── 08-common_data_structures
 ├── 09-rare_data_structures
-├── 10-rare_data_structures
+├── 10-functional_language
 ├── 100_days_rust
 │   ├── PR001-age_to_days
 │   ├── PR002-finding_nemo
@@ -140,6 +140,30 @@ Lo más básico de todos los lenguajes de programación.
 - LinkedList
 
 ### [10 - Functional Language](./10-functional_language)
+
+- Clousures
+  - Fn
+  - FnMut
+  - FnOnce
+- Iteradores
+  - Iter
+  - IterMut
+- Operaciones Intermedias
+  - Filter
+  - Map
+  - Filter_Map
+  - Skip
+  - Take
+  - Cloned
+  - Enumerate
+  - Zip
+- Operaciones Terminales
+  - Sum
+  - Count
+  - Find
+  - Any
+  - All
+  - Fold
 
 ## Ejercicios
 
