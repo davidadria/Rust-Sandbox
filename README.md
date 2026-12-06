@@ -251,7 +251,10 @@ Lo más básico de todos los lenguajes de programación.
 
 ### [Pipelines](./ejercicios/AC11-pipelines)
 
--
+- Clousures
+- Iteradores
+- Operaciones Intermedias
+- Operaciones Terminales
 
 ## 100 Days of Rust
 
