@@ -5,19 +5,25 @@ Aprendiendo Rust desde 0
 ## Recursos
 
 Toda la información del lenguaje
+
 [Web-Oficial](https://rust-lang.org/es/)
 
 Guía a Seguir
+
 [Roadmap](https://roadmap.sh/rust)
 
 Libro Oficial
+
 [ES - El Lenguaje de Programación Rust](https://book.rustlang-es.org/)
+
 [EN - The Rust Programming Language](https://doc.rust-lang.org/book/)
 
 Ejemplos Ejecutables
+
 [Rust-By-Example](https://doc.rust-lang.org/rust-by-example/es/index.html)
 
 Proyectos de Internet
+
 [100 Days of Rust](https://github.com/LiveGray/100-Days-Of-Rust)
 
 ## Estructura
