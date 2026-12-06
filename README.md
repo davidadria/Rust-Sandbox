@@ -61,7 +61,7 @@ Rust-Sandbox/
 │   ├── AC08-gestor_inventario
 │   ├── AC09-libreta_profesor
 │   ├── AC10-gestor_tareas
-│   ├── AC10-gestor_tareas
+│   ├── AC11-pipelines
 │   └── AC12-feed_contenido
 ├── .gitignore
 └── README.md
