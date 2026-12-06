@@ -175,7 +175,14 @@ Lo más básico de todos los lenguajes de programación.
 
 ### [11 - Generics & Traits](./11-generics_traits)
 
--
+- Generics
+  - Funciones
+  - Structs
+  - Enums
+- Traits
+  - Definir
+  - Implementar
+  - Default Value
 
 ## Ejercicios
 
