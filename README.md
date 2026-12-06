@@ -59,7 +59,8 @@ Rust-Sandbox/
 │   ├── AC07-cuenta_bancaria
 │   ├── AC08-gestor_inventario
 │   ├── AC09-libreta_profesor
-│   └── AC10-gestor_tareas
+│   ├── AC10-gestor_tareas
+│   └── AC11-pipelines
 ├── .gitignore
 └── README.md
 ```
@@ -247,6 +248,10 @@ Lo más básico de todos los lenguajes de programación.
 - HashMap
 - BTreeMap
 - BTreeSet
+
+### [Pipelines](./ejercicios/AC11-pipelines)
+
+-
 
 ## 100 Days of Rust
 
