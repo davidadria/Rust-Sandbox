@@ -61,7 +61,8 @@ Rust-Sandbox/
 │   ├── AC08-gestor_inventario
 │   ├── AC09-libreta_profesor
 │   ├── AC10-gestor_tareas
-│   └── AC11-pipelines
+│   ├── AC10-gestor_tareas
+│   └── AC12-feed_contenido
 ├── .gitignore
 └── README.md
 ```
@@ -267,6 +268,13 @@ Lo más básico de todos los lenguajes de programación.
 - Iteradores
 - Operaciones Intermedias
 - Operaciones Terminales
+
+### [Feed Contenido](./ejercicios/AC12-feed_contenido)
+
+- Struct
+- Impl
+- Traits
+- Generics
 
 ## 100 Days of Rust
 
