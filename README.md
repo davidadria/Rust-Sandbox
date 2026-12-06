@@ -34,6 +34,7 @@ Rust-Sandbox/
 ├── 07-impl_blocks
 ├── 08-common_data_structures
 ├── 09-rare_data_structures
+├── 10-rare_data_structures
 ├── 100_days_rust
 │   ├── PR001-age_to_days
 │   ├── PR002-finding_nemo
@@ -137,6 +138,8 @@ Lo más básico de todos los lenguajes de programación.
 - Queue
 - BinaryHeap
 - LinkedList
+
+### [10 - Functional Language](./10-functional_language)
 
 ## Ejercicios
 

@@ -1,0 +1,10 @@
+[package]
+name = "functional_language"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[[bin]]
+name = "10-functional_language"
+path = "src/main.rs"
