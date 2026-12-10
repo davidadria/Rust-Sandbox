@@ -301,21 +301,21 @@ Lo más básico de todos los lenguajes de programación.
 - Arrays
 - Bucle While
 
-### [Día 5: Pair Socks](./100_days_of_rust/PR005-pair_socks)
+### [Día 5: Pair Socks](./100_days_rust/PR005-pair_socks)
 
 - Vec (adelantado)
 - Bucle for
 - Borrowing
 - Programacion Funcional (adelantado)
 
-### [Día 6: Next Prime](./100_days_of_rust/PR006-next_prime)
+### [Día 6: Next Prime](./100_days_rust/PR006-next_prime)
 
 - Bucle For
 - Bucle While
 - Condicionales
 - Funciones
 
-### [Día 7: Merge Sorted Array](./100_days_of_rust/PR007-merge_sorted_array)
+### [Día 7: Merge Sorted Array](./100_days_rust/PR007-merge_sorted_array)
 
 - Arrays
 - Loop
