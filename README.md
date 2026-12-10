@@ -185,6 +185,10 @@ Lo más básico de todos los lenguajes de programación.
   - Implementar
   - Default Value
 
+### [12 - Packages, Modules & Crates](./12-packages_modules_crates)
+
+-
+
 ## Ejercicios
 
 ### [Calculadora](./ejercicios/AC01-calculadora)
