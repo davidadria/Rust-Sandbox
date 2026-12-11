@@ -42,6 +42,7 @@ Rust-Sandbox/
 ├── 09-rare_data_structures
 ├── 10-functional_language
 ├── 11-generics_traits
+├── 12-packages_modules_crates
 ├── 100_days_rust
 │   ├── PR001-age_to_days
 │   ├── PR002-finding_nemo
@@ -187,7 +188,13 @@ Lo más básico de todos los lenguajes de programación.
 
 ### [12 - Packages, Modules & Crates](./12-packages_modules_crates)
 
--
+- Definiciones
+  - Paquetes
+  - Crates
+  - Módulos
+- Módulos
+- Use
+- Rutas
 
 ## Ejercicios
 
