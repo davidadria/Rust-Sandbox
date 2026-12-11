@@ -63,7 +63,8 @@ Rust-Sandbox/
 │   ├── AC09-libreta_profesor
 │   ├── AC10-gestor_tareas
 │   ├── AC11-pipelines
-│   └── AC12-feed_contenido
+│   ├── AC12-feed_contenido
+│   └── AC13-biblioteca_digital
 ├── .gitignore
 └── README.md
 ```
@@ -286,6 +287,10 @@ Lo más básico de todos los lenguajes de programación.
 - Impl
 - Traits
 - Generics
+
+### [Biblioteca Digital](./ejercicios/AC13-biblioteca_digital)
+
+-
 
 ## 100 Days of Rust
 
