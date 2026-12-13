@@ -81,20 +81,20 @@ Lo más básico de todos los lenguajes de programación.
 
 ### [01 - Variables, DataTypes and Constants](./01-variables_data_types_constants)
 
-- Declaración de variables
-- Tipos de dato
+- Declaración De Variables
+- Tipos De Dato
 - Constantes
 - Mutabilidad
 
 ### [02 - Control Flow Constructs](./02-control_flow_constructs)
 
-- if / else
-- if / let
-- match
-- for
-- while
-- loop
-- break
+- If / Else
+- If / Let
+- Match
+- For
+- While
+- Loop
+- Break
 
 ### [03 - Functions and Method Syntax](./03-functions_methods)
 
@@ -107,8 +107,8 @@ Lo más básico de todos los lenguajes de programación.
 
 - Declaracion
 - Instanciar (atajo incluido)
-- Obtener valores
-- Traspasar y cambiar valores
+- Obtener Valores
+- Traspasar y Cambiar Valores
 - Tuple Struct
 - Unit Struct
 
@@ -121,7 +121,7 @@ Lo más básico de todos los lenguajes de programación.
 
 ### [06 - Ownership, Borrowing and Slices](./06-ownership_borrowing_slices)
 
-- Reglas universales
+- Reglas Universales
 - Ownership (y a qué se aplica)
 - Scope Básico
 - Borrowing (mutable e inmutable)
@@ -210,16 +210,16 @@ Lo más básico de todos los lenguajes de programación.
 
 ### [Consola Nave Espacial](./ejercicios/AC02-nave_espacial)
 
-- Pedir datos al usuario (std::io)
+- Pedir Datos Al Usuario (std::io)
 - Condicionales
 - Bucles
 
 ### [Funciones Básicas](./ejercicios/AC03-funciones_basicas)
 
-- Funciones que reciben parametros
-- Funciones que devuelven valor
-- Operaciones matematicas simples
-- Manejo simple de strings
+- Funciones Que reciben Parametros
+- Funciones Que devuelven Valor
+- Operaciones Matematicas Simples
+- Manejo Simple De Strings
 
 ### [RPG](./ejercicios/AC04-rpg)
 
@@ -263,7 +263,7 @@ Lo más básico de todos los lenguajes de programación.
 - Funciones
 - Vec
 - Ownership & Borrowing
-- Control de errores simple
+- Control De Errores Simple
 
 ### [Gestor de Tareas](./ejercicios/AC10-gestor_tareas)
 
@@ -290,13 +290,18 @@ Lo más básico de todos los lenguajes de programación.
 
 ### [Biblioteca Digital](./ejercicios/AC13-biblioteca_digital)
 
--
+- Módulos
+- Use y Mod
+- Structs, Impl, Enums
+- Traits
+- Match-Option
+- Ownership & Borrowing Medio
 
 ## 100 Days of Rust
 
 ### [Día 1: Convertir Años a Días](./100_days_rust/PR001-age_to_days)
 
-- Pedir datos al usuario (std::io)
+- Pedir Datos Al Usuario (std::io)
 - Parsear String -> Int
 
 ### [Día 2: Buscando a Nemo](./100_days_rust/PR002-finding_nemo)
@@ -320,7 +325,7 @@ Lo más básico de todos los lenguajes de programación.
 ### [Día 5: Pair Socks](./100_days_rust/PR005-pair_socks)
 
 - Vec (adelantado)
-- Bucle for
+- Bucle For
 - Borrowing
 - Programacion Funcional (adelantado)
 
