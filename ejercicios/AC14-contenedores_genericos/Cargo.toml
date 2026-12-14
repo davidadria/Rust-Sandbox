@@ -1,0 +1,6 @@
+[package]
+name = "AC14-contenedores_genericos"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]

@@ -64,7 +64,8 @@ Rust-Sandbox/
 │   ├── AC10-gestor_tareas
 │   ├── AC11-pipelines
 │   ├── AC12-feed_contenido
-│   └── AC13-biblioteca_digital
+│   ├── AC13-biblioteca_digital
+│   └── AC14-contenedores_genericos
 ├── .gitignore
 └── README.md
 ```
@@ -296,6 +297,12 @@ Lo más básico de todos los lenguajes de programación.
 - Traits
 - Match-Option
 - Ownership & Borrowing Medio
+
+### [Contenedores Genericos](./ejercicios/AC14-contenedores_genericos)
+
+- Definir Traits Personalziados
+- Implementar Traits
+- Funciones Genéricas
 
 ## 100 Days of Rust
 
