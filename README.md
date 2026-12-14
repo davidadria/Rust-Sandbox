@@ -300,6 +300,8 @@ Lo más básico de todos los lenguajes de programación.
 
 ### [Contenedores Genericos](./ejercicios/AC14-contenedores_genericos)
 
+- Módulos
+- Clousures
 - Definir Traits Personalziados
 - Implementar Traits
 - Funciones Genéricas
