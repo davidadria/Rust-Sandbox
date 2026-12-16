@@ -201,7 +201,11 @@ Lo más básico de todos los lenguajes de programación.
 
 ### [13 - Error Handling](./13-error_handling)
 
--
+- Errores Irrecuperables
+  - Panic
+- Errores Recueprables
+  - Match
+  - If
 
 ## Ejercicios
 
