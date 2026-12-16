@@ -43,6 +43,7 @@ Rust-Sandbox/
 ├── 10-functional_language
 ├── 11-generics_traits
 ├── 12-packages_modules_crates
+├── 13-error_handling
 ├── 100_days_rust
 │   ├── PR001-age_to_days
 │   ├── PR002-finding_nemo
@@ -197,6 +198,10 @@ Lo más básico de todos los lenguajes de programación.
 - Módulos
 - Use
 - Rutas
+
+### [13 - Error Handling](./13-error_handling)
+
+-
 
 ## Ejercicios
 
