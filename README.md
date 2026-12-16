@@ -67,7 +67,8 @@ Rust-Sandbox/
 │   ├── AC11-pipelines
 │   ├── AC12-feed_contenido
 │   ├── AC13-biblioteca_digital
-│   └── AC14-contenedores_genericos
+│   ├── AC14-contenedores_genericos
+│   └── AC15-parser_configuracion
 ├── .gitignore
 └── README.md
 ```
@@ -322,6 +323,14 @@ Lo más básico de todos los lenguajes de programación.
 - Definir Traits Personalziados
 - Implementar Traits
 - Funciones Genéricas
+
+### [Parser Configuracion](./ejercicios/AC15-parser_configuracion)
+
+- Struct
+- Error Handling
+  - Normal
+  - Panic
+  - Propagación
 
 ## 100 Days of Rust
 
