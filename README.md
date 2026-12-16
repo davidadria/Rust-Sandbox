@@ -44,6 +44,7 @@ Rust-Sandbox/
 ├── 11-generics_traits
 ├── 12-packages_modules_crates
 ├── 13-error_handling
+├── 14-explicit_limetimes
 ├── 100_days_rust
 │   ├── PR001-age_to_days
 │   ├── PR002-finding_nemo
@@ -206,6 +207,13 @@ Lo más básico de todos los lenguajes de programación.
 - Errores Recueprables
   - Match
   - If
+
+### [14 - Explicit Lifetimes](./14-explicit_lifetimes)
+
+- Reglas
+- Lifetimes Simples
+- Especificar Lifetimes
+- Lifetimes en Structs & Impl
 
 ## Ejercicios
 
