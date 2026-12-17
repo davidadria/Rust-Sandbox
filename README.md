@@ -326,11 +326,10 @@ Lo más básico de todos los lenguajes de programación.
 
 ### [Parser Configuracion](./ejercicios/AC15-parser_configuracion)
 
-- Struct
-- Error Handling
-  - Normal
-  - Panic
-  - Propagación
+- Slices
+- Enum Error
+- Match Result
+- Let Ok()
 
 ## 100 Days of Rust
 
