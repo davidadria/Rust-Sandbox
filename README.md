@@ -68,7 +68,8 @@ Rust-Sandbox/
 │   ├── AC12-feed_contenido
 │   ├── AC13-biblioteca_digital
 │   ├── AC14-contenedores_genericos
-│   └── AC15-parser_configuracion
+│   ├── AC15-parser_configuracion
+│   └── AC16-extractor_logs
 ├── .gitignore
 └── README.md
 ```
@@ -330,6 +331,11 @@ Lo más básico de todos los lenguajes de programación.
 - Enum Error
 - Match Result
 - Let Ok()
+
+### [Extractor de Logs](./ejercicios/AC16-extractor_logs)
+
+- Slices
+- Lifetimes
 
 ## 100 Days of Rust
 
