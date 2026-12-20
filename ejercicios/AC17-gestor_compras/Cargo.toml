@@ -1,0 +1,6 @@
+[package]
+name = "AC17-gestor_compras"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]

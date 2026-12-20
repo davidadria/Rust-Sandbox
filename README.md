@@ -69,7 +69,8 @@ Rust-Sandbox/
 │   ├── AC13-biblioteca_digital
 │   ├── AC14-contenedores_genericos
 │   ├── AC15-parser_configuracion
-│   └── AC16-extractor_logs
+│   ├── AC16-extractor_logs
+│   └── AC17-gestor_compras
 ├── .gitignore
 └── README.md
 ```
@@ -336,6 +337,11 @@ Lo más básico de todos los lenguajes de programación.
 
 - Slices
 - Lifetimes
+
+### [Gestor Comrpas](./ejercicios/AC17-gestor_compras)
+
+- Clousures
+- Genericos
 
 ## 100 Days of Rust
 
